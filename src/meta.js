@@ -1,6 +1,9 @@
 // What the menu, the rules page and the cards of RUNO Halum say and look like
 const BIG = { T: 'TIGER', G: 'GOAT', J: 'JUMP', X: 'TRAP' }, SUB = { T: 'বাঘ', G: 'ছাগল', J: 'হালুম!', X: 'বাঘ বন্দি' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'halum', motif: 'firefly', start: 'হালুম দাও', line: 'বনের ভেতর বাঘ চুপচাপ এগোচ্ছে', vars: { hot: '#ff7a18', ink: '#240c00', r: '14px', skew: '0deg', track: '-.03em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#d8ff6a', glow: [1, 0.5, 0.1], core: [1, 0.85, 0.4] },
   key: 'halum', tag: 'HALUM', top: 'TIGERS · GOATS', piece: 'গুটি',
   showcase: [['o', 'T'], ['g', 'G'], ['r', 'J'], ['b', 'X'], ['o', 'G'], ['y', 'T'], ['g', 'J'], ['p', 'X'], ['r', 'T'], ['x', 'back']],
   toss: [['o', 'T'], ['g', 'G'], ['r', 'J'], ['b', 'X'], ['y', 'G'], ['p', 'T'], ['g', 'X'], ['r', 'J']],
